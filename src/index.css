@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 228 22% 96%;
+    --foreground: 225 6% 18%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 225 6% 18%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 225 6% 18%;
+
+    --primary: 236 48% 44%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 229 100% 83%;
+    --secondary-foreground: 236 48% 44%;
+
+    --muted: 235 38% 85%;
+    --muted-foreground: 225 6% 35%;
+
+    --accent: 44 100% 71%;
+    --accent-foreground: 225 6% 18%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 235 38% 85%;
+    --input: 235 38% 85%;
+    --ring: 236 48% 44%;
+
+    --radius: 0.75rem;
+
+    /* Custom colors for financial app */
+    --slate-blue: 236 48% 44%;
+    --misty-blue: 229 100% 83%;
+    --gray-lavender: 235 38% 85%;
+    --soft-graphite: 225 6% 18%;
+    --light-gray: 228 22% 96%;
+    --amber-yellow: 44 100% 71%;
+  }
+
+  .dark {
+    --background: 225 6% 18%;
+    --foreground: 228 22% 96%;
+
+    --card: 225 6% 22%;
+    --card-foreground: 228 22% 96%;
+
+    --popover: 225 6% 22%;
+    --popover-foreground: 228 22% 96%;
+
+    --primary: 229 100% 83%;
+    --primary-foreground: 225 6% 18%;
+
+    --secondary: 236 48% 44%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 235 38% 35%;
+    --muted-foreground: 235 38% 75%;
+
+    --accent: 44 100% 71%;
+    --accent-foreground: 225 6% 18%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 235 38% 35%;
+    --input: 235 38% 35%;
+    --ring: 229 100% 83%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
